@@ -1,0 +1,10 @@
+name_skgp = input("Enter your name: ")
+age_skgp = input("Enter your age: ")
+course_skgp = input("Enter your course: ")
+university_skgp = input("Enter your university: ")
+
+print("\n----- STUDENT PROFILE -----")
+print("Name:", name_skgp)
+print("Age:", age_skgp)
+print("Course:", course_skgp)
+print("University:", university_skgp)
